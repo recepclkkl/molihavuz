@@ -1,0 +1,2 @@
+/*
+  Content-Security-Policy: script-src-elem 'unsafe-inline' https://cdn.tailwindcss.com https://unpkg.com
