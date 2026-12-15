@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://molihavuz.com.tr/sitemap.xml
+Sitemap: https://www.molihavuz.com.tr/sitemap.xml
